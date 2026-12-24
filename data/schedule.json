@@ -1,0 +1,88 @@
+{
+  "source": "https://app.notion.com/p/42809a68050b80e8b765da0a89ab3a85",
+  "retrieved_on": "2026-12-24",
+  "timezone": "Asia/Tokyo",
+  "notes": "Source only includes single dates; these are milestones, not work durations. Empty-name 12/05 and 12/14 rows omitted.",
+  "events": [
+    {
+      "date": "2026-12-04",
+      "title": "まこ進捗報告",
+      "notion_url": "https://app.notion.com/p/42c09a68050b8044a2cdc9732e342cd9"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "見出し決定",
+      "notion_url": "https://app.notion.com/p/42c09a68050b805aa657c3b8ca915e97"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "見出し・内容",
+      "notion_url": "https://app.notion.com/p/42c09a68050b8011854cca913311afc9"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "阿部さん・松本さんと相談",
+      "notion_url": "https://app.notion.com/p/42c09a68050b80dc8efcd71cd9295ce1"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "見出しと内容の改善版をSlackで連絡",
+      "notion_url": "https://app.notion.com/p/42c09a68050b80ad9c20f97dc4906fa9"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "松本さんと相談",
+      "notion_url": "https://app.notion.com/p/42c09a68050b80ff9d7cecce7a5714b6"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Slack提出",
+      "notion_url": "https://app.notion.com/p/42c09a68050b80d5bde2d65901ba1485"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "ミーティング",
+      "notion_url": "https://app.notion.com/p/42c09a68050b80a9b1bfcff6c6f74d2d"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "ミーティング",
+      "notion_url": "https://app.notion.com/p/42c09a68050b8005bd22ee7918398e94"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "ミーティング",
+      "notion_url": "https://app.notion.com/p/42c09a68050b80d78601daeff50ad1a9"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "ミーティング",
+      "notion_url": "https://app.notion.com/p/42c09a68050b806a9ec4e103af107e19"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "ミーティング",
+      "notion_url": "https://app.notion.com/p/42c09a68050b800096a1db77f3a7037a"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "ミーティング",
+      "notion_url": "https://app.notion.com/p/42c09a68050b8003a434da0a1f18d3a0"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "最終決定",
+      "notion_url": "https://app.notion.com/p/42c09a68050b80fc8939c0126294bfde"
+    },
+    {
+      "date": "2027-01-03",
+      "title": "スライド完",
+      "notion_url": "https://app.notion.com/p/42c09a68050b80d59cb7e5c8f700e237"
+    },
+    {
+      "date": "2027-02-12",
+      "title": "CTCさんへプレゼン",
+      "notion_url": "https://app.notion.com/p/42809a68050b80b8a2f4df13d6866a3b"
+    }
+  ]
+}
